@@ -1,0 +1,43 @@
+* {
+ margin: 0;
+ padding: 0;
+}
+.main{
+    background-image: url(assest/images/IN-en-20261221-TRIFECTA-perspective_30475b52-5a55-4a74-a2cd-92316e3ef0dd_medium.jpg);
+  height: 80vh;
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: 100vw;
+  position: relative;
+}
+.main .box{
+    height: 80vh;
+    width: 100%;
+    /* opacity: 0.44; */
+    position: absolute;
+    top: 0;
+    /* background-color: black; */
+    background-image: linear-gradient(to bottom, rgba(3,3,3,3),rgba(0,0,0,0));
+}
+nav{
+    padding-top: 2.88vh;
+    padding-left: 0.2vh;
+    display: flex;
+    max-width: 80vw;
+    justify-content: space-between;
+    align-items: center;
+    margin: auto;
+    
+
+}
+nav img{
+    width: 148px;
+    z-index: 10;
+    position: relative;
+}
+nav > div > button{
+    background-color: yellow;
+    z-index: 10;
+    position: relative;
+    min-width: auto;
+}
