@@ -1,24 +1,89 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Netflix Clone</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
     <div class="main">
-        <nav >
-           <span> <img width="140" src="Netflix_2015_logo.svg" alt=""></span>
-           <div>
-            <button class="lang">English</button>
-            <button>Sign In</button>
-           </div>
+        <nav>
+            <span> <img width="140" src="Netflix_2015_logo.svg" alt=""></span>
+            <div class="buttons">
+
+                <select class="options">
+                    <option value="en">English</option>
+                    <option value="Hi">Hindi</option>
+                </select>
+                <button>Sign In</button>
+            </div>
         </nav>
         <div class="box">
-            
+
         </div>
-        
-    </main>
+        <div class="hero">
+            <span>Unlimited movies,</span>
+            <span>shows, and more</span>
+            <span>Starts at ₹149. Cancel at any time.</span>
+            <span>Ready to watch? Enter your email to create or restart your membership.</span>
+            <div class="email-form">
+                <input type="email" placeholder="Email address">
+                <button type="submit">Get Started</button>
+
+            </div>
+
+        </div>
+       
+
+    </div>
+     
+<div class="movie-list-contanier">
+    <h1 class="movie-list-title">Trending Now</h1>
+
+    <div class="movie-list-wrapper">
+        <div class="movie-list">
+
+            <!-- First group -->
+            <div class="movie-list-group">
+
+                <div class="movie-list-item"><img src="assest/images/img1.webp" alt=""></div>
+                <div class="movie-list-item"><img src="assest/images/img2.webp" alt=""></div>
+                <div class="movie-list-item"><img src="assest/images/img3.webp" alt=""></div>
+                <div class="movie-list-item"><img src="assest/images/img4.webp" alt=""></div>
+                <div class="movie-list-item"><img src="assest/images/img5.webp" alt=""></div>
+                <div class="movie-list-item"><img src="assest/images/img6.webp" alt=""></div>
+                <div class="movie-list-item"><img src="assest/images/img7.webp" alt=""></div>
+                <div class="movie-list-item"><img src="assest/images/img8.webp" alt=""></div>
+                <div class="movie-list-item"><img src="assest/images/img9.webp" alt=""></div>
+                <div class="movie-list-item"><img src="assest/images/img10.webp" alt=""></div>
+
+            </div>
+
+            <!-- Duplicate group -->
+            <div class="movie-list-group" aria-hidden="true">
+
+                <div class="movie-list-item"><img src="assest/images/img1.webp" alt=""></div>
+                <div class="movie-list-item"><img src="assest/images/img2.webp" alt=""></div>
+                <div class="movie-list-item"><img src="assest/images/img3.webp" alt=""></div>
+                <div class="movie-list-item"><img src="assest/images/img4.webp" alt=""></div>
+                <div class="movie-list-item"><img src="assest/images/img5.webp" alt=""></div>
+                <div class="movie-list-item"><img src="assest/images/img6.webp" alt=""></div>
+                <div class="movie-list-item"><img src="assest/images/img7.webp" alt=""></div>
+                <div class="movie-list-item"><img src="assest/images/img8.webp" alt=""></div>
+                <div class="movie-list-item"><img src="assest/images/img9.webp" alt=""></div>
+                <div class="movie-list-item"><img src="assest/images/img10.webp" alt=""></div>
+
+            </div>
+
+        </div>
+    </div>
+</div>
+
+
+
 </body>
+
 </html>
